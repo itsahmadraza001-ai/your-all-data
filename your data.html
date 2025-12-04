@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hacked</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: black;
+      color: #00ff00;
+      font-family: monospace;
+      padding: 10px;
+      overflow: hidden;
+    }
+    #hack {
+      white-space: pre-wrap;
+      animation: scroll 10s linear infinite;
+    }
+    @keyframes scroll {
+      0% {transform: translateY(100%);}
+      100% {transform: translateY(-100%);}
+    }
+    .center-text {
+      position: fixed;
+      top: 40%;
+      width: 100%;
+      text-align: center;
+      font-size: 22px;
+      color: red;
+      font-weight: bold;
+      animation: flash 1s infinite;
+    }
+    @keyframes flash {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+  </style>
+</head>
+<body>
+  <div class="center-text">⚠ You Are Successfully Hacked by Ahmii Hacker ⚠</div>
+  <div id="hack"></div>
+
+  <script>
+    let text = "";
+    const chars = "01 ";
+    for(let i = 0; i < 1000; i++) {
+text += chars[Math.floor(Math.random() * chars.length)];
+      if(i % 80 === 0) text += "\n";
+    }
+    document.getElementById("hack").innerText = text;
+  </script>
+</body>
+</html>
